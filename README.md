@@ -1,0 +1,2 @@
+# GH1361
+This is for test some program 
